@@ -1,0 +1,16 @@
+POHÁDKOVÉ BLUDIŠTĚ
+
+Spuštění: otevřete index.html (Chrome, Edge, Safari). Hlas Vlasta je už hotový ve složce "hlas".
+Tablet: nahrajte na GitHub Pages celý obsah této složky včetně souboru hlas.js (jako u ostatních her).
+
+Ovládání: držet prst tam, kam má holčička jít (nebo šipky/WASD). Tlačítka ↺ ↻ otáčejí kameru.
+Cíl: najít zlatý klíč (svítí do dálky), pak bránu. Na křižovatkách radí postavičky, ale jen když vyřeší úkol.
+Nástrahy: zamčené brány, lepkavé bahno, koulející se míče, časované brány, kouzelné houby (teleporty).
+Sbírání: hvězdičky (měna do obchůdku), písmenka tajného slova, truhly s bonusovým úkolem.
+Po každém levelu: hvězdičky za výkon + pohádková truhla s trofejí. Každý 5. level je "velká brána" (3 úkoly).
+Za dokončený svět je dárek (mazlíček, ozdoba). Po všech světech zlatá koruna a nové kolo s většími bludišti.
+
+Rodičovské nastavení: podržet ozubené kolečko vlevo dole 1,5 s (čísla, typy úloh, míče, odemknutí světů, smazání postupu).
+Hra je vánoční: svět "Vánoční dílna" je během prosince a začátku ledna první.
+
+Změna textů/hlasu: zdrojáky jsou ve složce pohadkove-bludiste-zdroj (npm install, pak python build.py; gen_voice.py vytvoří hlas).
